@@ -84,6 +84,11 @@ buildNumber.properties
 **/src/main/resources/application*.yml
 **/src/test/resources/application*.properties
 **/src/test/resources/application*.yml
+# Allow sanitized examples to be tracked
+!**/src/main/resources/application-example.properties
+!**/src/main/resources/application-example.yml
+!**/src/test/resources/application-example.properties
+!**/src/test/resources/application-example.yml
 
 # IDE specific files
 .idea/
